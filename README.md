@@ -2,7 +2,7 @@
 
 Ediz brand assets and usage rules: full logo, symbol, wordmark and print sheet, in SVG, PNG and vector PDF.
 
-`index.html` is the brand system page (in Portuguese), with usage rules, measured contrast, tokens and every download.
+`index.html` is the brand system page (in Portuguese), with usage rules, measured contrast, tokens and every download. It is live at https://edizeducation.github.io/brand-system/.
 
 > The vectors in this kit were redrawn from the logo bank artwork. If you have the original vector exports, replace the files and keep the same names.
 
@@ -27,7 +27,7 @@ Core rule: **the layers carry the color, the name signs in black.**
 ## Structure
 
 ```
-ediz-brand-system/
+brand-system/
 ├── index.html   Brand system (full page)
 ├── logo/        Full lockup (symbol + wordmark)
 ├── wordmark/    Name only, no symbol
