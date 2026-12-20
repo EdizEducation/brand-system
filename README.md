@@ -79,6 +79,10 @@ Each symbol version ships a multi-resolution `.ico` (16 to 256 px). The generic 
 
 ---
 
+## Download
+
+The whole kit in one file: [ediz-brand-kit.zip](https://github.com/EdizEducation/brand-system/releases/latest/download/ediz-brand-kit.zip). It is rebuilt automatically on every change to `main` and holds `logo/`, `wordmark/`, `symbol/`, `print/` and this README.
+
 ## Formats
 
 - **SVG**: vector, for web and screens. Transparent background.

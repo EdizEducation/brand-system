@@ -1,0 +1,29 @@
+name: Brand kit zip
+
+# Builds ediz-brand-kit.zip from the asset folders on every push to main and
+# keeps it attached to a rolling "kit" release, so the page can link to
+# releases/latest/download/ediz-brand-kit.zip.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the zip
+        run: zip -r ediz-brand-kit.zip logo wordmark symbol print README.md
+      - name: Publish to the rolling release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view kit >/dev/null 2>&1; then
+            gh release upload kit ediz-brand-kit.zip --clobber
+          else
+            gh release create kit ediz-brand-kit.zip --title "Brand kit" --notes "Latest brand kit files, rebuilt on every change to main." --latest
+          fi
