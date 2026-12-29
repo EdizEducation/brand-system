@@ -1,6 +1,6 @@
 # Ediz · Brand System
 
-Ediz brand assets and usage rules: full logo, symbol, wordmark and print sheet, in SVG, PNG and vector PDF.
+Ediz brand assets and usage rules: full logo, symbol, wordmark, print sheet and wallpapers, in SVG, PNG and vector PDF.
 
 `index.html` is the brand system page (in Portuguese), with usage rules, measured contrast, tokens and every download. It is live at https://edizeducation.github.io/brand-system/.
 
@@ -33,7 +33,7 @@ brand-system/
 ├── wordmark/    Name only, no symbol
 ├── symbol/      Symbol only, app icon and .ico favicons
 ├── print/       Multi-page PDF ready for print vendors
-├── wallpapers/  Wallpapers (coming soon)
+├── wallpapers/  Wallpapers for desktop and mobile
 └── social/      Social media templates (coming soon)
 ```
 
@@ -66,6 +66,17 @@ The three layers without the name, for favicons, app icons, avatars and small sp
 
 Each symbol version ships a multi-resolution `.ico` (16 to 256 px). The generic `favicon.ico` uses the app icon. Usage: `<link rel="icon" href="favicon.ico">`.
 
+### wallpapers/ · desktop and mobile
+
+Each one comes in `desktop/` (5120 × 2880) and `mobile/` (1440 × 3120).
+
+| File | Use |
+|---|---|
+| `ediz-wallpaper-steps-on-deep` | The fold of the symbol across the whole screen, sky blue to deep blue. |
+| `ediz-wallpaper-edges-on-deep` | Only the front and side faces of the deep layer, on deep blue. The quiet one. |
+| `ediz-wallpaper-layers-on-dark` / `-on-light` | The symbol enlarged, bleeding off the screen. |
+| `ediz-wallpaper-logo-on-dark` / `-on-light` | The full logo in the center. |
+
 ---
 
 ## Quick rules
@@ -81,7 +92,7 @@ Each symbol version ships a multi-resolution `.ico` (16 to 256 px). The generic 
 
 ## Download
 
-The whole kit in one file: [ediz-brand-kit.zip](https://github.com/EdizEducation/brand-system/releases/latest/download/ediz-brand-kit.zip). It is rebuilt automatically on every change to `main` and holds `logo/`, `wordmark/`, `symbol/`, `print/` and this README.
+The whole kit in one file: [ediz-brand-kit.zip](https://github.com/EdizEducation/brand-system/releases/latest/download/ediz-brand-kit.zip). It is rebuilt automatically on every change to `main` and holds `logo/`, `wordmark/`, `symbol/`, `print/`, `wallpapers/` and this README.
 
 ## Formats
 
