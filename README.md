@@ -68,14 +68,20 @@ Each symbol version ships a multi-resolution `.ico` (16 to 256 px). The generic 
 
 ### wallpapers/ · desktop and mobile
 
-Each one comes in `desktop/` (5120 × 2880) and `mobile/` (1440 × 3120).
+Named `ediz-wallpaper-<theme>-on-<background>`, each one in `desktop/` (5120 × 2880) and `mobile/` (1440 × 3120).
 
-| File | Use |
-|---|---|
-| `ediz-wallpaper-steps-on-deep` | The fold of the symbol across the whole screen, sky blue to deep blue. |
-| `ediz-wallpaper-edges-on-deep` | Only the front and side faces of the deep layer, on deep blue. The quiet one. |
-| `ediz-wallpaper-layers-on-dark` / `-on-light` | The symbol enlarged, bleeding off the screen. |
-| `ediz-wallpaper-logo-on-dark` / `-on-light` | The full logo in the center. |
+| Theme | Backgrounds | What it is |
+|---|---|---|
+| `steps` | `deep` | The fold of the symbol across the whole screen, sky blue to deep blue. |
+| `pages` | `dark`, `light` | Stacked sheets that get thicker in steps, one group per blue. |
+| `stairs` | `dark`, `light` | The symbol repeated, each one starting where the last one ends. |
+| `mosaic` | `deep` | Flat blocks with crops of the brand itself. |
+| `layers` | `dark`, `light` | The symbol enlarged, bleeding off the screen. |
+| `edges` | `deep` | Only the front and side faces of the deep layer, on deep blue. The quiet one. |
+| `symbol` | `dark`, `light`, `deep` | The symbol alone in the center. |
+| `logo` | `dark`, `light`, `deep` | The full logo in the center. |
+| `name` | `deep`, `light` | The wordmark as large as it goes, vertical on mobile. |
+| `phrase` | `deep`, `light` | "Cada coisa no seu nível." with the logo. |
 
 ---
 
